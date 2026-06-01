@@ -1,0 +1,12 @@
+{
+  "name": "js-orientacao-objetos-aula1",
+  "version": "1.0.0",
+  "description": "Projeto do bytebank para seus clientes",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "license": "ISC",
+  "author": "Mateus Claudio",
+  "type":"module"
+}
